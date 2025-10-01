@@ -1,0 +1,39 @@
+{
+  "brands": {
+    "toyota": "Toyota",
+    "skoda": "Skoda"
+  },
+  "models": {
+    "corolla": "Corolla",
+    "fantasia": "Fantasia",
+    "corolla_turkey": "Corolla (Turkey)",
+    "a8_style": "Skoda A8 Style"
+  },
+  "variants": {
+    "variant_2": "Second Trim",
+    "variant_2_autopark": "Second Trim (Auto Park)"
+  },
+  "conditions": {
+    "condition_new": "Brand new, factory condition",
+    "condition_except_door": "Factory condition except door and fender",
+    "condition_like_new": "Factory condition, like new"
+  },
+  "service": {
+    "service_agency": "Agency Services"
+  },
+  "license": {
+    "license_2years": "2 Years License"
+  },
+  "transmission": { "automatic": "Automatic", "manual": "Manual" },
+  "color": { "red": "Red", "white": "White" },
+  "mileage": "{{count}} km" ,
+  
+  "________________________NAVBAR LINKS_________________________________" :"," ,
+
+  "navbar": {
+    "home": "Home",
+    "about": "About Us",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  }
+}

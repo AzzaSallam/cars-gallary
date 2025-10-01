@@ -1,0 +1,77 @@
+
+[
+  {
+    "id": 1,
+    "brand": "toyota",
+    "model": "corolla",
+    "year": 2022,
+    "variantKey": "variant_2",
+    "conditionKey": "condition_new",
+    "mileage": 33000,
+    "serviceKey": "service_agency",
+    "licenseKey": "license_2years",
+    "transmission": "automatic",
+    "color": "red",
+    "images": [
+      "/assets/cars-imgs/toyota-red1/toyutared1 (2).jpg",
+      "/assets/cars-imgs/toyota-red1/toyutared2.jpg",
+      "/assets/cars-imgs/toyota-red1/toyutared3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "brand": "skoda",
+    "model": "fantasia",
+    "year": 2011,
+    "variantKey": "variant_2",
+    "conditionKey": "condition_except_door",
+    "mileage": null,
+    "serviceKey": null,
+    "licenseKey": null,
+    "ownership": null,
+    "transmission": "automatic",
+    "color": "white",
+    "images": [
+      "/assets/cars-imgs/skoda-white/skoda-white1.jpg",
+      "/assets/cars-imgs/skoda-white/skoda-white2.jpg",
+      "/assets/cars-imgs/skoda-white/skoda-white3.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "brand": "toyota",
+    "model": "corolla_turkey",
+    "year": 2014,
+    "variantKey": "variant_2_autopark",
+    "conditionKey": "condition_like_new",
+    "mileage": null,
+    "serviceKey": null,
+    "licenseKey": null,
+    "ownership": null,
+    "transmission": "automatic",
+    "color": "white",
+    "images": [
+      "/assets/cars-imgs/toyotacrulla-white/toyotacrulla-white1.jpg",
+      "/assets/cars-imgs/toyotacrulla-white/toyotacrulla-white2.jpg",
+      "/assets/cars-imgs/toyotacrulla-white/toyotacrulla-white3.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "brand": "skoda",
+    "model": "a8_style",
+    "year": 2024,
+    "variantKey": null,
+    "conditionKey": "condition_like_new",
+    "mileage": 18000,
+    "serviceKey": "service_agency",
+    "licenseKey": null,
+    "transmission": "automatic",
+    "color": "white",
+    "images": [
+      "/assets/cars-imgs/skoda24/skoda24-1.jpg",
+      "/assets/cars-imgs/skoda24/skoda24-2.jpg",
+      "/assets/cars-imgs/skoda24/skoda24-3.jpg"
+    ]
+  }
+]

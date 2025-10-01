@@ -1,0 +1,45 @@
+{
+  "brands": {
+    "toyota": "تويوتا",
+    "skoda": "سكودا"
+  },
+  "models": {
+    "corolla": "كورولا",
+    "fantasia": "فانتازيا",
+    "corolla_turkey": "كورولا (تركي)",
+    "a8_style": "سكودا A8 ستايل"
+  },
+  "variants": {
+    "variant_2": "الفئة الثانية",
+    "variant_2_autopark": "الفئة الثانية (أوتو بارك)"
+  },
+  "conditions": {
+    "condition_new": "فابريكا بالكامل زيروووو",
+    "condition_except_door": "فابريكا بالكامل عدا باب ورفرف",
+    "condition_like_new": "فابريكا بالكامل بحالة الزيرو"
+  },
+  "service": {
+    "service_agency": "صيانات توكيل"
+  },
+  "license": {
+    "license_2years": "رخصة سنتين"
+  },
+  "transmission": {
+    "automatic": "أوتوماتيك",
+    "manual": "مانيوال"
+  },
+  "color": {
+    "red": "أحمر",
+    "white": "أبيض"
+  },
+  "mileage": "{{count}} كم" ,
+
+  "________________________NAVBAR LINKS_________________________________" :"," ,
+
+  "navbar": {
+    "home": "الرئيسية",
+    "about": "من نحن",
+    "gallery": "المعرض",
+    "contact": "اتصل بنا"
+  }
+}
